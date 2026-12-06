@@ -113,7 +113,7 @@
 
 Балансировщик принимает HTTP-запросы и направляет их через целевую группу на одну из двух виртуальных машин.
 
-[Схема инфраструктуры](screenshots/38-infrastructure-scheme.png)
+[Схема инфраструктуры](screenshots/38-infrastructure-scheme.drawio.png)
 
 [Карта балансировщика из консоли](screenshots/39-load-balancer-map.jpg)
 
