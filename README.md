@@ -36,7 +36,7 @@
 
 - Имя: **rasulov-artyom-2612-hw4-vm**
 - ОС: Ubuntu 24.04.5 LTS
-- Платформа: Shared-core
+- Платформа: Intel Ice Lake
 - Гарантированная доля vCPU: 50%
 - CPU: 2 vCPU
 - RAM: 2 ГБ
